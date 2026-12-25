@@ -869,7 +869,7 @@ function renderSheet(feature) {
   }
 
   const dirUrl = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(fullAddr || `${p.property_address || ''} Michigan`);
-  const searchUrl = 'https://www.google.com/search?q=' + encodeURIComponent(`${p.likely || p.billing_household || p.owner_name || ''} Jewish Michigan`);
+  const searchUrl = 'https://www.google.com/search?q=' + encodeURIComponent(`${p.likely || p.billing_household || p.owner_name || ''} Jewish Detroit`);
   const companyBtn = p.otype === 'company'
     ? `<a class="sh-act" href="https://mibusinessregistry.lara.state.mi.us/search/business" target="_blank" rel="noopener noreferrer" data-n="${esc(p.owner_name)}" onclick="try{navigator.clipboard.writeText(this.dataset.n)}catch(_){}">MI LARA</a>`
     : '';
